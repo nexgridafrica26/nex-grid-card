@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="obsidian">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maureen Waithera Mwangi — Nex Grid Energy Africa</title>
+
+  <!-- Open Graph / WhatsApp / LinkedIn Link Preview Tags -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Maureen Waithera Mwangi — Nex Grid Energy Africa" />
+  <meta property="og:description" content="Founder & Lead Analyst | C&I Solar PV & BESS Pre-Feasibility in minutes. Tap to open my digital business card." />
+  <meta property="og:url" content="https://nex-grid-africa.vercel.app/card" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#1c2a26" id="metaThemeColor" />
+
+  <style>
+    /* ---------- 3 THEME PRESETS ---------- */
+    :root,
+    [data-theme="obsidian"] {
+      --bg-page-top: #1f302b;
+      --bg-page: #111816;
+      --env-body: #1c2a26;
+      --env-flap: #243631;
+      --env-border: #2f4740;
+      --env-text: #ffffff;
+      --env-sub: #b7c6c1;
+      --env-eyebrow: #9cb0aa;
+      --seal-bg: linear-gradient(145deg, #d9944e, #a86425);
+      --seal-border: #f0c28b;
+      --seal-text: #ffffff;
+      --accent: #d48c46;
+      --accent-hover: #e09b57;
+      --accent-text: #141b19;
+      --prompt-text: #f3c48e;
+      --header-bg: #1c2a26;
+      --header-text: #ffffff;
+      --header-role: #f0c28b;
+      --header-sub: #a9bbb5;
+      --card-bg: #faf8f4;
+      --text-dark: #18201e;
+      --text-muted: #52615d;
+      --text-light: #eef2f0;
+      --line: #e2dfd7;
+      --badge-bg: #efe7da;
+      --badge-text: #6b4319;
+      --surface-soft: #f0ede6;
+      --footer-bg: #f3f0e8;
+      --pill-bg: #e7e3d9;
+      --link-accent: #9e5d1e;
+      --switcher-bg: rgba(255, 255, 255, 0.08);
+      --switcher-border: rgba(255, 255, 255, 0.16);
+      --switcher-text: #d7e2de;
+      --radius: 16px;
+    }
+
+    [data-theme="ivory"] {
+      --bg-page-top: #f4f1ea;
+      --bg-page: #e8e3d9;
+      --env-body: #ffffff;
+      --env-flap: #f7f4ee;
+      --env-border: #d8d2c6;
+      --env-text: #1b2220;
+      --env-sub: #5c6663;
+      --env-eyebrow: #7c8582;
+      --seal-bg: linear-gradient(145deg, #2b3532, #151b19);
+      --seal-border: #c5b494;
+      --seal-text: #f5f1e8;
+      --accent: #1f2926;
+      --accent-hover: #33423d;
+      --accent-text: #ffffff;
+      --prompt-text: #1f2926;
+      --header-bg: #f6f3ed;
+      --header-text: #18201e;
+      --header-role: #8c6a38;
+      --header-sub: #5f6865;
+      --card-bg: #ffffff;
+      --text-dark: #18201e;
+      --text-muted: #58615e;
+      --text-light: #18201e;
+      --line: #e6e1d7;
+      --badge-bg: #f2ede3;
+      --badge-text: #6e5226;
+      --surface-soft: #f7f4ee;
+      --footer-bg: #f6f3ed;
+      --pill-bg: #ebe6dc;
+      --link-accent: #7a5c2a;
+      --switcher-bg: rgba(24, 32, 30, 0.06);
+      --switcher-border: rgba(24, 32, 30, 0.14);
+      --switcher-text: #36403d;
+    }
+
+    [data-theme="terracotta"] {
+      --bg-page-top: #4b2419;
+      --bg-page: #2b130d;
+      --env-body: #6e3524;
+      --env-flap: #82402c;
+      --env-border: #9c533c;
+      --env-text: #fff7f0;
+      --env-sub: #ebd0c1;
+      --env-eyebrow: #e0b8a2;
+      --seal-bg: linear-gradient(145deg, #e0a95b, #b37328);
+      --seal-border: #f7d9aa;
+      --seal-text: #2a140c;
+      --accent: #d99b4e;
+      --accent-hover: #e6ad65;
+      --accent-text: #26120b;
+      --prompt-text: #f7d3a0;
+      --header-bg: #5c2b1d;
+      --header-text: #fff7f0;
+      --header-role: #f4c88c;
+      --header-sub: #e0c1b0;
+      --card-bg: #fdf8f2;
+      --text-dark: #2a1a14;
+      --text-muted: #684d42;
+      --text-light: #fff7f0;
+      --line: #ebdacf;
+      --badge-bg: #f5e5d5;
+      --badge-text: #7a3e22;
+      --surface-soft: #f5ece4;
+      --footer-bg: #f6ede4;
+      --pill-bg: #eadad0;
+      --link-accent: #8f4325;
+      --switcher-bg: rgba(255, 245, 235, 0.1);
+      --switcher-border: rgba(255, 245, 235, 0.22);
+      --switcher-text: #f4dfd2;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, var(--bg-page-top) 0%, var(--bg-page) 68%);
+      color: var(--text-light);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      gap: 14px;
+      transition: background 0.35s ease, color 0.35s ease;
+    }
+
+    /* ---------- THEME SWITCHER BAR ---------- */
+    .theme-bar {
+      display: inline-flex;
+      gap: 6px;
+      padding: 5px;
+      border-radius: 999px;
+      background: var(--switcher-bg);
+      border: 1px solid var(--switcher-border);
+      backdrop-filter: blur(8px);
+    }
+
+    .theme-chip {
+      border: none;
+      background: transparent;
+      color: var(--switcher-text);
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .theme-chip .dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.45);
+    }
+
+    .theme-chip.active {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .stage {
+      width: 100%;
+      max-width: 410px;
+      position: relative;
+    }
+
+    /* ---------- CLOSED ENVELOPE ---------- */
+    .envelope {
+      background: var(--env-body);
+      border: 1px solid var(--env-border);
+      border-radius: 20px;
+      padding: 40px 26px 32px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+      transition: opacity 0.4s ease, transform 0.5s ease, background 0.35s ease, border-color 0.35s ease;
+    }
+
+    .envelope::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 110px;
+      background: var(--env-flap);
+      clip-path: polygon(0 0, 100% 0, 50% 82%);
+      border-bottom: 1px solid var(--env-border);
+      transform-origin: top center;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), background 0.35s ease;
+      z-index: 1;
+    }
+
+    .envelope.opening::before {
+      transform: rotateX(170deg);
+    }
+
+    .envelope.hidden {
+      display: none;
+    }
+
+    .seal-btn {
+      position: relative;
+      z-index: 2;
+      width: 78px;
+      height: 78px;
+      margin: 26px auto 22px;
+      border-radius: 50%;
+      border: 2px solid var(--seal-border);
+      background: var(--seal-bg);
+      color: var(--seal-text);
+      font-weight: 700;
+      font-size: 1.25rem;
+      letter-spacing: 1px;
+      cursor: pointer;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28), inset 0 1px 4px rgba(255,255,255,0.3);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .seal-btn:hover {
+      transform: scale(1.06);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+    }
+
+    .eyebrow {
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--env-eyebrow);
+      margin-bottom: 6px;
+    }
+
+    .env-title {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: var(--env-text);
+      margin-bottom: 6px;
+    }
+
+    .env-sub {
+      font-size: 0.9rem;
+      color: var(--env-sub);
+      margin-bottom: 24px;
+    }
+
+    .open-prompt {
+      background: transparent;
+      border: 1px solid var(--accent);
+      color: var(--prompt-text);
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .open-prompt:hover {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .skip-link {
+      display: block;
+      margin: 18px auto 0;
+      font-size: 0.75rem;
+      color: var(--env-eyebrow);
+      background: none;
+      border: none;
+      cursor: pointer;
+      text-decoration: underline;
+    }
+
+    /* ---------- OPENED CARD ---------- */
+    .card-wrapper {
+      display: none;
+      opacity: 0;
+      transform: translateY(28px) scale(0.97);
+      transition: opacity 0.45s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .card-wrapper.visible {
+      display: block;
+    }
+
+    .card-wrapper.in {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .card {
+      background: var(--card-bg);
+      color: var(--text-dark);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.32);
+      border: 1px solid var(--line);
+    }
+
+    .card-header {
+      background: var(--header-bg);
+      color: var(--header-text);
+      padding: 22px 22px 18px;
+      position: relative;
+      border-bottom: 1px solid var(--line);
+      transition: background 0.35s ease;
+    }
+
+    .card-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+
+    .re-seal-btn {
+      background: var(--switcher-bg);
+      border: 1px solid var(--switcher-border);
+      color: var(--header-sub);
+      font-size: 0.72rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+
+    .name {
+      font-size: 1.32rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .role {
+      font-size: 0.86rem;
+      color: var(--header-role);
+      font-weight: 600;
+      margin-top: 3px;
+    }
+
+    .company {
+      font-size: 0.8rem;
+      color: var(--header-sub);
+      margin-top: 2px;
+    }
+
+    .card-body {
+      padding: 18px 22px 14px;
+    }
+
+    .positioning {
+      font-size: 0.88rem;
+      line-height: 1.48;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 0.73rem;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .primary-ctas {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 11px 12px;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: transform 0.15s ease, background 0.2s ease;
+    }
+
+    .btn:active { transform: scale(0.98); }
+
+    .btn-primary {
+      background: var(--env-body);
+      color: var(--env-text);
+      border: 1px solid var(--env-border);
+    }
+
+    .btn-accent {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .btn-accent:hover { background: var(--accent-hover); }
+
+    /* ---------- TABS ---------- */
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      padding: 9px 4px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+    }
+
+    .tab-btn.active {
+      color: var(--text-dark);
+      border-bottom-color: var(--accent);
+    }
+
+    .tab-panel {
+      display: none;
+      min-height: 150px;
+      animation: fadeIn 0.25s ease;
+    }
+
+    .tab-panel.active { display: block; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .panel-title {
+      font-size: 0.92rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text-dark);
+    }
+
+    .proof-list {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .proof-list li {
+      font-size: 0.81rem;
+      line-height: 1.42;
+      color: var(--text-muted);
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .proof-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 900;
+    }
+
+    .proof-list strong { color: var(--text-dark); }
+
+    .mini-box {
+      background: var(--surface-soft);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 8px;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      color: var(--text-muted);
+    }
+
+    .mini-box strong { color: var(--text-dark); display: block; margin-bottom: 2px; }
+
+    .panel-link {
+      display: inline-block;
+      margin-top: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--link-accent);
+      text-decoration: none;
+    }
+
+    .panel-link:hover { text-decoration: underline; }
+
+    /* ---------- FOOTER ---------- */
+    .card-footer {
+      border-top: 1px solid var(--line);
+      padding: 12px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: var(--footer-bg);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 8px;
+    }
+
+    .social-links a {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-dark);
+      text-decoration: none;
+      padding: 5px 8px;
+      border-radius: 6px;
+      background: var(--pill-bg);
+    }
+
+    .copy-btn {
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: none;
+      border: 1px solid var(--line);
+      color: var(--text-dark);
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- THEME SWITCHER -->
+  <nav class="theme-bar" aria-label="Card theme">
+    <button class="theme-chip active" data-set-theme="obsidian">
+      <span class="dot" style="background:#1c2a26;"></span> Obsidian
+    </button>
+    <button class="theme-chip" data-set-theme="ivory">
+      <span class="dot" style="background:#f7f4ee;"></span> Ivory
+    </button>
+    <button class="theme-chip" data-set-theme="terracotta">
+      <span class="dot" style="background:#7a3e22;"></span> Terracotta
+    </button>
+  </nav>
+
+  <main class="stage">
+    <!-- CLOSED ENVELOPE -->
+    <section class="envelope" id="envelope">
+      <button class="seal-btn" id="sealBtn" aria-label="Open business card">NG</button>
+      <p class="eyebrow">Padma · Nairobi, Kenya</p>
+      <h1 class="env-title">Nex Grid Energy Africa</h1>
+      <p class="env-sub">C&amp;I Solar PV &amp; BESS Pre-Feasibility</p>
+      <button class="open-prompt" id="openBtn">Tap seal to open →</button>
+      <button class="skip-link" id="skipBtn">Skip animation</button>
+    </section>
+
+    <!-- OPENED CARD -->
+    <section class="card-wrapper" id="cardWrapper">
+      <article class="card">
+        <header class="card-header">
+          <div class="card-top-row">
+            <span class="eyebrow" style="margin:0;color:var(--header-sub);">Padma · Nairobi, Kenya</span>
+            <button class="re-seal-btn" id="reSealBtn">Close ↺</button>
+          </div>
+          <h2 class="name">Maureen Waithera Mwangi</h2>
+          <p class="role">Founder &amp; Lead Analyst</p>
+          <p class="company">Nex Grid Energy Africa</p>
+        </header>
+
+        <div class="card-body">
+          <p class="positioning">
+            Commercial &amp; industrial solar sizing, tariff modeling, and battery energy storage pre-feasibility in minutes—not weeks.
+          </p>
+          <span class="badge">★ Sustainable Brand Innovation Award · Nov 2026</span>
+
+          <div class="primary-ctas">
+            <button class="btn btn-primary" id="vcfBtn">Save Contact (.vcf)</button>
+            <a class="btn btn-accent" href="https://nex-grid-africa.vercel.app" target="_blank" rel="noopener">Open Live App →</a>
+          </div>
+
+          <!-- TABS -->
+          <div class="tabs" role="tablist">
+            <button class="tab-btn active" data-tab="what" role="tab">What It Does</button>
+            <button class="tab-btn" data-tab="partners" role="tab">Partnerships</button>
+            <button class="tab-btn" data-tab="contact" role="tab">Credentials</button>
+          </div>
+
+          <!-- TAB A -->
+          <div class="tab-panel active" id="tab-what">
+            <p class="panel-title">Bankable Pre-Feasibility, Fast</p>
+            <ul class="proof-list">
+              <li><strong>Tariff &amp; BESS Sizing:</strong> Built-in presets (including NERSA) that automatically recommend battery capacity alongside solar PV.</li>
+              <li><strong>Decarbonization Metrics:</strong> Instant Scope 1 &amp; 2 displacement readouts for lender and board decks.</li>
+              <li><strong>Installer Pro + Bessie Co-Pilot:</strong> Streamlined workflows for EPC engineers sizing real C&amp;I sites.</li>
+            </ul>
+            <a class="panel-link" href="https://nex-grid-africa.vercel.app" target="_blank" rel="noopener">Try a Sample Run →</a>
+          </div>
+
+          <!-- TAB B -->
+          <div class="tab-panel" id="tab-partners">
+            <p class="panel-title">Work With Nex Grid in 2027</p>
+            <div class="mini-box">
+              <strong>For EPCs &amp; OEMs</strong>
+              30-day Founding EPC Pilot launching January 2027 + opt-in hardware preset integration.
+            </div>
+            <div class="mini-box">
+              <strong>For Lenders &amp; Policy</strong>
+              Pre-feasibility screening briefs aligned with green-lending and wheeling frameworks.
+            </div>
+            <a class="panel-link" href="mailto:maureenmwangicw@gmail.com?subject=Nex%20Grid%2015-Min%20Calibration">Book 15-Min Calibration →</a>
+          </div>
+
+          <!-- TAB C -->
+          <div class="tab-panel" id="tab-contact">
+            <p class="panel-title">Direct Lines &amp; Verification</p>
+            <ul class="proof-list">
+              <li><strong>Location:</strong> Rironi / Limuru · Kiambu County, Kenya</li>
+              <li><strong>IP Registration:</strong> KECOBO Ref: RZ109242</li>
+              <li><strong>Phone / WhatsApp:</strong> +254 748 428 165</li>
+              <li><strong>Email:</strong> maureenmwangicw@gmail.com</li>
+            </ul>
+            <a class="panel-link" href="https://wa.me/254748428165?text=Hi%20Maureen%2C%20I%20just%20opened%20your%20Nex%20Grid%20e-card%20and%20would%20love%20to%20connect." target="_blank" rel="noopener">Send a Quick WhatsApp →</a>
+          </div>
+        </div>
+
+        <footer class="card-footer">
+          <div class="social-links">
+            <a href="https://wa.me/254748428165" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="mailto:maureenmwangicw@gmail.com">Email</a>
+            <a href="https://www.linkedin.com/in/maureen-mwangi-energy" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <button class="copy-btn" id="copyBtn">Copy Link</button>
+        </footer>
+      </article>
+    </section>
+  </main>
+
+  <script>
+    const root = document.documentElement;
+    const metaTheme = document.getElementById("metaThemeColor");
+    const themeColors = {
+      obsidian: "#1c2a26",
+      ivory: "#f6f3ed",
+      terracotta: "#5c2b1d"
+    };
+
+    function applyTheme(theme) {
+      if (!themeColors[theme]) return;
+      root.setAttribute("data-theme", theme);
+      metaTheme.setAttribute("content", themeColors[theme]);
+      document.querySelectorAll(".theme-chip").forEach((chip) => {
+        chip.classList.toggle("active", chip.dataset.setTheme === theme);
+      });
+      try { localStorage.setItem("nexgrid-card-theme", theme); } catch {}
+    }
+
+    document.querySelectorAll(".theme-chip").forEach((chip) => {
+      chip.addEventListener("click", () => applyTheme(chip.dataset.setTheme));
+    });
+
+    try {
+      const savedTheme = localStorage.getItem("nexgrid-card-theme");
+      if (savedTheme) applyTheme(savedTheme);
+    } catch {}
+
+    // Envelope open / close
+    const envelope = document.getElementById("envelope");
+    const cardWrapper = document.getElementById("cardWrapper");
+
+    function openCard(skip = false) {
+      if (skip) {
+        envelope.classList.add("hidden");
+        cardWrapper.classList.add("visible", "in");
+        return;
+      }
+      envelope.classList.add("opening");
+      setTimeout(() => {
+        envelope.classList.add("hidden");
+        cardWrapper.classList.add("visible");
+        requestAnimationFrame(() => cardWrapper.classList.add("in"));
+      }, 420);
+    }
+
+    function closeCard() {
+      cardWrapper.classList.remove("in");
+      setTimeout(() => {
+        cardWrapper.classList.remove("visible");
+        envelope.classList.remove("hidden", "opening");
+      }, 280);
+    }
+
+    document.getElementById("sealBtn").addEventListener("click", () => openCard(false));
+    document.getElementById("openBtn").addEventListener("click", () => openCard(false));
+    document.getElementById("skipBtn").addEventListener("click", () => openCard(true));
+    document.getElementById("reSealBtn").addEventListener("click", closeCard);
+
+    // Tab switching
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+      });
+    });
+
+    // Save Contact (.vcf)
+    document.getElementById("vcfBtn").addEventListener("click", () => {
+      const vcard = [
+        "BEGIN:VCARD",
+        "VERSION:3.0",
+        "N:Mwangi;Maureen;Waithera;;",
+        "FN:Maureen Waithera Mwangi",
+        "ORG:Nex Grid Energy Africa (Padma)",
+        "TITLE:Founder & Lead Analyst",
+        "TEL;TYPE=CELL:+254748428165",
+        "EMAIL:maureenmwangicw@gmail.com",
+        "URL:https://nex-grid-africa.vercel.app",
+        "X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/maureen-mwangi-energy",
+        "NOTE:C&I Solar PV & BESS Pre-Feasibility | KECOBO Ref: RZ109242",
+        "END:VCARD"
+      ].join("\n");
+
+      const blob = new Blob([vcard], { type: "text/vcard" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "Maureen-Mwangi-Nex-Grid.vcf";
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    // Copy Link
+    document.getElementById("copyBtn").addEventListener("click", async () => {
+      const btn = document.getElementById("copyBtn");
+      try {
+        await navigator.clipboard.writeText(window.location.href);
+        btn.textContent = "Copied!";
+      } catch {
+        btn.textContent = "Copy URL manually";
+      }
+      setTimeout(() => (btn.textContent = "Copy Link"), 1800);
+    });
+  </script>
+</body>
+</html>
